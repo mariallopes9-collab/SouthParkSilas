@@ -1,0 +1,144 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-image: url(img/background.jpg);
+    background-size: 100%;
+    overflow: hidden;
+    font-family: "DM Sans", sans-serif;
+     backdrop-filter: blur(4px);
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header img {
+    filter: drop-shadow(5px 5px 10px rgba(0, 0, 0, 0.5));
+}
+
+#doce img {
+    width: 200px;
+    border-radius: 20px;
+}
+
+#hora {
+    margin-top: 10px;
+    color: #88cae9;
+    font-size: 30px;
+    font-weight: 500;
+    text-shadow: 0 0 8px rgb(156, 204, 243);
+}
+
+.card {
+    background-color: white;
+    width: 350px;
+    padding: 30px;
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+h2 {
+    margin-bottom: 20px;
+    color: #4fbeff;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    font-family: "DM Sans", sans-serif;
+    border: 2px solid #c0e6ff;
+    border-radius: 12px;
+    outline: none;
+    margin-bottom: 15px;
+    transition: 0.3s;
+}
+
+button {
+    background-color: #6fd1ff;
+    color: white;
+    font-family: "DM Sans", sans-serif;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+    background-color: #2b86bb;
+}
+
+#mensagem {
+    margin-top: 20px;
+    color: #1b6c85;
+}
+
+#doce {
+    font-size: 90px;
+    margin-top: 25px;
+
+    transition: 0.5s;
+}
+
+
+.animar {
+    transform: rotate(15deg) scale(1.2);
+}
+
+.container {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.personagens {
+    position: absolute;
+    display: flex;
+    gap: 10px;
+    z-index: 1;
+    opacity: 0;
+    transition: 0.5s;
+}
+
+.personagens img {
+    width: 85px;
+    border-radius: 15px;
+    transform: translateY(40px);
+    transition: 0.5s;
+    filter: drop-shadow(5px 5px 10px rgba(0, 0, 0, 0.5));
+}
+
+
+.card {
+    position: relative;
+    z-index: 2;
+    transition: 0.5s;
+}
+
+.container:hover .card {
+    transform: translateY(-45px);
+}
+
+.container:hover .personagens {
+    opacity: 1;
+}
+
+.container:hover .personagens img {
+    transform: translateY(150px) rotate(-5deg);
+}
